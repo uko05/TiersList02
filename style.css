@@ -128,8 +128,8 @@ header {
 }
 
 .image-list img {
-    width: 100px; /* 画像の幅を固定 */
-    height: 100px; /* 画像の高さを固定 */
+    width: 98px; /* 画像の幅を固定(2026-12-12 10列にしたので、1行7人入るよう100→98) */
+    height: 98px; /* 画像の高さを固定 */
     object-fit: cover;
     cursor: pointer;
     border-radius: 4px; /* 角丸を追加 */
