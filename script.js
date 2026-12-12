@@ -195,6 +195,7 @@ const i18n = {
     path_abundance: "豊穣",
     path_remembrance: "記憶",
     path_elation: "愉悦",
+    path_finality: "終焉",
   },
   en: {
     title: "Honkai:StarRail Oshi Character Ranking【Path】",
@@ -213,6 +214,7 @@ const i18n = {
     path_abundance: "Abundance",
     path_remembrance: "Remembrance",
     path_elation: "Elation",
+    path_finality: "Finality",
   }
 };
 
@@ -369,15 +371,16 @@ function loadImages() {
         }
 
         const columnMapping = {
-            'kaimetsu': [0, 9,  18],
-            'junsyu':   [1, 10, 19],
-            'kyomu':    [2, 11, 20],
-            'tie':      [3, 12, 21],
-            'songo':    [4, 13, 22],
-            'tyouwa':   [5, 14, 23],
-            'houjou':   [6, 15, 24],
-            'kioku':    [7, 16, 25],
-            'yuetu':    [8, 17, 26]
+            'kaimetsu': [0, 10, 20],
+            'junsyu':   [1, 11, 21],
+            'kyomu':    [2, 12, 22],
+            'tie':      [3, 13, 23],
+            'songo':    [4, 14, 24],
+            'tyouwa':   [5, 15, 25],
+            'houjou':   [6, 16, 26],
+            'kioku':    [7, 17, 27],
+            'yuetu':    [8, 18, 28],
+            'syuen':    [9, 19, 29]
         };
 
         const positions = columnMapping[category] || [];
@@ -469,15 +472,16 @@ function loadImages() {
 
     function updateImageNumbers(tabCategory) {
         const columnMapping = {
-            'kaimetsu': [0, 9,  18],
-            'junsyu':   [1, 10, 19],
-            'kyomu':    [2, 11, 20],
-            'tie':      [3, 12, 21],
-            'songo':    [4, 13, 22],
-            'tyouwa':   [5, 14, 23],
-            'houjou':   [6, 15, 24],
-            'kioku':    [7, 16, 25],
-            'yuetu':    [8, 17, 26]
+            'kaimetsu': [0, 10, 20],
+            'junsyu':   [1, 11, 21],
+            'kyomu':    [2, 12, 22],
+            'tie':      [3, 13, 23],
+            'songo':    [4, 14, 24],
+            'tyouwa':   [5, 15, 25],
+            'houjou':   [6, 16, 26],
+            'kioku':    [7, 17, 27],
+            'yuetu':    [8, 18, 28],
+            'syuen':    [9, 19, 29]
         };
 
         const selectedCategory = tabSelections[tabCategory] || [];
@@ -491,15 +495,16 @@ function loadImages() {
 
     function repositionImages(tabCategory) {
         const columnMapping = {
-            'kaimetsu': [0, 9,  18],
-            'junsyu':   [1, 10, 19],
-            'kyomu':    [2, 11, 20],
-            'tie':      [3, 12, 21],
-            'songo':    [4, 13, 22],
-            'tyouwa':   [5, 14, 23],
-            'houjou':   [6, 15, 24],
-            'kioku':    [7, 16, 25],
-            'yuetu':    [8, 17, 26]
+            'kaimetsu': [0, 10, 20],
+            'junsyu':   [1, 11, 21],
+            'kyomu':    [2, 12, 22],
+            'tie':      [3, 13, 23],
+            'songo':    [4, 14, 24],
+            'tyouwa':   [5, 15, 25],
+            'houjou':   [6, 16, 26],
+            'kioku':    [7, 17, 27],
+            'yuetu':    [8, 18, 28],
+            'syuen':    [9, 19, 29]
         };
 
         const selectedCategory = tabSelections[tabCategory] || [];
@@ -530,15 +535,16 @@ function loadImages() {
     function restoreSelectionState(category) {
         const selectedCategory = tabSelections[category] || [];
         const columnMapping = {
-            'kaimetsu': [0, 9,  18],
-            'junsyu':   [1, 10, 19],
-            'kyomu':    [2, 11, 20],
-            'tie':      [3, 12, 21],
-            'songo':    [4, 13, 22],
-            'tyouwa':   [5, 14, 23],
-            'houjou':   [6, 15, 24],
-            'kioku':    [7, 16, 25],
-            'yuetu':    [8, 17, 26]
+            'kaimetsu': [0, 10, 20],
+            'junsyu':   [1, 11, 21],
+            'kyomu':    [2, 12, 22],
+            'tie':      [3, 13, 23],
+            'songo':    [4, 14, 24],
+            'tyouwa':   [5, 15, 25],
+            'houjou':   [6, 16, 26],
+            'kioku':    [7, 17, 27],
+            'yuetu':    [8, 18, 28],
+            'syuen':    [9, 19, 29]
         };
         const positions = columnMapping[category] || [];
 
